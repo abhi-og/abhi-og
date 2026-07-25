@@ -12,7 +12,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhay-soni-650b13410)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:abhispacesoni@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-abhi--og-181717?style=for-the-badge&logo=github)](https://github.com/abhi-og)
 
 ![](https://komarev.com/ghpvc/?username=abhi-og&style=for-the-badge&color=7B2CBF)
 
@@ -59,13 +58,13 @@ https://github.com/abhi-og/jee-tracker
 ## Certifications
 
 - Google Analytics Certification
+- **Agentic AI Certified Foundations Associate — Oracle**
 - HP LIFE – Critical Thinking in the AI Era
 - AI Workshop – Headstart Bootcamp 2026
 - Robotics Workshop – Headstart Bootcamp 2026
 
 ## Coding Profiles
 
-- GitHub: https://github.com/abhi-og
 - LeetCode: AbhaySO_NI
 - Codeforces: Abhay_soni
 
@@ -100,7 +99,6 @@ Goal:
 
 - Email: abhispacesoni@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abhay-soni-650b13410
-- GitHub: https://github.com/abhi-og
 
 ---
 
