@@ -23,7 +23,7 @@
 
 I'm **Abhay Soni**, a B.Tech student in **Computer Science & Artificial Intelligence** at **Newton School of Technology × Rishihood University**.
 
-I'm currently building strong programming fundamentals while learning C++, Python, Git, Linux and Data Structures & Algorithms. My long-term goal is to become a meaningful **Open Source Contributor**.
+I'm currently building strong programming fundamentals while learning C++, Python, Git and Data Structures & Algorithms. My long-term goal is to become a meaningful **Open Source Contributor**.
 
 ## Tech Stack
 
@@ -34,7 +34,6 @@ I'm currently building strong programming fundamentals while learning C++, Pytho
 - C++
 - Data Structures & Algorithms
 - Git & GitHub
-- Linux
 
 ## Interests
 
