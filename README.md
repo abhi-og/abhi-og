@@ -1,4 +1,4 @@
-# Abhay Soni
+# *Abhay Soni*
 
 > **Computer Science Student | Open Source Enthusiast**
 
@@ -57,11 +57,11 @@ https://github.com/abhi-og/jee-tracker
 
 ## Certifications
 
-- Google Analytics Certification
+- **Google Analytics Certification**
 - **Agentic AI Certified Foundations Associate — Oracle**
-- HP LIFE – Critical Thinking in the AI Era
-- AI Workshop – Headstart Bootcamp 2026
-- Robotics Workshop – Headstart Bootcamp 2026
+- **HP LIFE – Critical Thinking in the AI Era**
+- **AI Workshop – Headstart Bootcamp 2026**
+- **Robotics Workshop – Headstart Bootcamp 2026**
 
 ## Coding Profiles
 
