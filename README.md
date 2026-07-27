@@ -1,4 +1,4 @@
-# *Abhay Soni*
+# Abhay Soni
 
 > **Computer Science Student | Open Source Enthusiast**
 
@@ -12,6 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhay-soni-650b13410)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:abhispacesoni@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white)](https://abhaysoni.dpdns.org/)
 
 ![](https://komarev.com/ghpvc/?username=abhi-og&style=for-the-badge&color=7B2CBF)
 
@@ -23,7 +24,7 @@
 
 I'm **Abhay Soni**, a B.Tech student in **Computer Science & Artificial Intelligence** at **Newton School of Technology × Rishihood University**.
 
-I'm currently building strong programming fundamentals while learning C++, Python, Git and Data Structures & Algorithms. My long-term goal is to become a meaningful **Open Source Contributor**.
+I'm currently building strong programming fundamentals while learning C++, Python, Git, Linux and Data Structures & Algorithms. My long-term goal is to become a meaningful **Open Source Contributor**.
 
 ## Tech Stack
 
@@ -34,6 +35,7 @@ I'm currently building strong programming fundamentals while learning C++, Pytho
 - C++
 - Data Structures & Algorithms
 - Git & GitHub
+- Linux
 
 ## Interests
 
@@ -56,11 +58,11 @@ https://github.com/abhi-og/jee-tracker
 
 ## Certifications
 
-- **Google Analytics Certification**
+- Google Analytics Certification
 - **Agentic AI Certified Foundations Associate — Oracle**
-- **HP LIFE – Critical Thinking in the AI Era**
-- **AI Workshop – Headstart Bootcamp 2026**
-- **Robotics Workshop – Headstart Bootcamp 2026**
+- HP LIFE – Critical Thinking in the AI Era
+- AI Workshop – Headstart Bootcamp 2026
+- Robotics Workshop – Headstart Bootcamp 2026
 
 ## Coding Profiles
 
@@ -98,6 +100,7 @@ Goal:
 
 - Email: abhispacesoni@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abhay-soni-650b13410
+- Portfolio: https://abhaysoni.dpdns.org/
 
 ---
 
