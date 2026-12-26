@@ -18,7 +18,7 @@
 <table width="100%" style="display:table;width:100%;table-layout:fixed;">
 <tr>
 <td width="62%" valign="top"><p>Building useful things and sharing the work in public.</p><p><strong>Focus:</strong> `TypeScript` · `CSS` · `HTML`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
-<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>4</strong> repos<br /><strong>4</strong> stars<br /><strong>135</strong> contributions<br /><strong>4</strong> followers</p></td>
+<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>9</strong> repos<br /><strong>4</strong> stars<br /><strong>228</strong> contributions<br /><strong>5</strong> followers</p></td>
 </tr>
 </table>
 
