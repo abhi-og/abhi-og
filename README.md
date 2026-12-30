@@ -1,20 +1,27 @@
 <div align="center">
 
-<p><sub>ABHI-OG · ABHAY SONI · LIVE PROFILE</sub></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Abhay%20Soni&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack,%20AI%20%26%20Systems%20Builder%20%C2%B7%20%40abhi-og&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Abhay Soni banner" />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-2&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-2&mode=dark" width="100%" alt="Abhay Soni animated Living Identity portrait and ASCII name" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=B.Tech+CSE+(AI)+%40+Newton+School+of+Technology;Shipping+Next.js%2C+Chrome+MV3+%26+Computer+Vision;3-Bot+Chess+AI+%C2%B7+Webcam+VFX+%C2%B7+Eye-Tracking+Cursor" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=B.Tech+CSE+(AI)+%40+Newton+School+of+Technology;Shipping+Next.js%2C+Chrome+MV3+%26+Computer+Vision;3-Bot+Chess+AI+%C2%B7+Webcam+VFX+%C2%B7+Eye-Tracking+Cursor" alt="Typing animation" />
 </picture>
 
-<p><strong>Full-Stack, AI &amp; Systems Builder</strong> · B.Tech CSE (AI) @ Newton School of Technology</p>
 <p>Learning by building — shipping Next.js apps, Chrome MV3 extensions, computer vision tools, and AI experiments in public.</p>
+
 <p>
-  <a href="https://abhaysoni.dpdns.org">Portfolio</a> ·
-  <a href="https://github.com/abhi-og">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/abhay-soni-650b13410">LinkedIn</a> ·
-  <a href="https://codeforces.com/profile/Abhay_soni">Codeforces</a> ·
-  <a href="mailto:abhispacesoni@gmail.com">Email</a>
+  <a href="https://abhaysoni.dpdns.org"><img src="https://img.shields.io/badge/Portfolio-abhaysoni.dpdns.org-0f172a?style=for-the-badge&logo=cloudflare&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://github.com/abhi-og"><img src="https://img.shields.io/badge/GitHub-@abhi--og-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abhay-soni-650b13410"><img src="https://img.shields.io/badge/LinkedIn-Abhay%20Soni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://codeforces.com/profile/Abhay_soni"><img src="https://img.shields.io/badge/Codeforces-Abhay__soni-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="mailto:abhispacesoni@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Total_Contributions-314-38bdf8?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="314 Total Contributions" />
+  <img src="https://img.shields.io/badge/Repositories-12-6366f1?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="12 Repositories" />
+  <img src="https://img.shields.io/badge/Stars-9-f59e0b?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="9 Stars" />
+  <img src="https://img.shields.io/badge/Followers-5-10b981?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="5 Followers" />
 </p>
 
 </div>
@@ -46,37 +53,42 @@
 
 <h2>What moves the work</h2>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&items=TypeScript+%26+Next.js%3A%3AFull-Stack+%26+AI%7CPython+%26+MediaPipe%3A%3ACV+%26+Desktop%7CChrome+MV3%3A%3ABrowser+Tooling&variant=wow&v=wow-highlights-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/highlights?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&items=TypeScript+%26+Next.js%3A%3AFull-Stack+%26+AI%7CPython+%26+MediaPipe%3A%3ACV+%26+Desktop%7CChrome+MV3%3A%3ABrowser+Tooling&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Abhay animated profile highlights" />
-</picture>
-
-<p align="center"><sub>From local on-device ML pipelines and Web Workers to browser extensions and edge-hosted web apps.</sub></p>
+<table width="100%" style="display:table;width:100%;table-layout:fixed;">
+<tr>
+  <td width="33%" valign="top">
+    <p><code>01 · FULL-STACK &amp; AI</code></p>
+    <p><strong>TypeScript &amp; Next.js</strong></p>
+    <p><sub>Interactive web apps, multi-engine AI arenas, edge-hosted portfolios, and Cloudflare D1 / Supabase backends.</sub></p>
+  </td>
+  <td width="33%" valign="top">
+    <p><code>02 · CV &amp; DESKTOP</code></p>
+    <p><strong>Python &amp; MediaPipe</strong></p>
+    <p><sub>On-device iris tracking, blink-timing cursor control for macOS, and local gesture-triggered webcam VFX pipelines.</sub></p>
+  </td>
+  <td width="33%" valign="top">
+    <p><code>03 · BROWSER TOOLING</code></p>
+    <p><strong>Chrome MV3 Extensions</strong></p>
+    <p><sub>Split-screen Codeforces IDE themes, automated GitHub solution sync, and cross-iframe Gamepad API controller mapping.</sub></p>
+  </td>
+</tr>
+</table>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 <h2>The tools behind the signal</h2>
 
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="Abhay animated technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,html,css,cloudflare,supabase,sqlite,git&perline=6&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,html,css,cloudflare,supabase,sqlite,git&perline=6&theme=dark" alt="Tech Stack Icons" />
 </picture>
+</div>
 
-<p align="center"><sub>TypeScript · JavaScript · Python · React 19 / Next.js · MediaPipe · Chrome MV3 · Cloudflare Workers &amp; D1 · Supabase · PyQt6</sub></p>
+<p align="center"><sub>TypeScript · JavaScript · Python · React 19 / Next.js 16 · MediaPipe · PyQt6 · Chrome MV3 · Stockfish WASM · Cloudflare Workers &amp; D1 · Supabase</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 <h2>Built, shipped, shared</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&repos=abhi-og%2FShatranj%2Cabhi-og%2FTRON%2Cabhi-og%2Fgazemouse%2Cabhi-og%2FCF-Vault&variant=wow&v=wow-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&repos=abhi-og%2FShatranj%2Cabhi-og%2FTRON%2Cabhi-og%2Fgazemouse%2Cabhi-og%2FCF-Vault&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="Abhay animated project constellation" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&repos=abhi-og%2FShatranj%2Cabhi-og%2FTRON%2Cabhi-og%2Fgazemouse%2Cabhi-og%2FCF-Vault&variant=wow-timeline&v=wow-timeline-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&repos=abhi-og%2FShatranj%2Cabhi-og%2FTRON%2Cabhi-og%2Fgazemouse%2Cabhi-og%2FCF-Vault&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="Abhay animated project launch timeline" />
-</picture>
 
 <table width="100%" style="display:table;width:100%;table-layout:fixed;">
 <tr>
@@ -136,22 +148,6 @@
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<h2>Momentum, made visible</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_Contributions-314-38bdf8?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="314 Total Contributions" />
-  <img src="https://img.shields.io/badge/Repositories-12-6366f1?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="12 Repositories" />
-  <img src="https://img.shields.io/badge/Stars-9-f59e0b?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="9 Stars" />
-  <img src="https://img.shields.io/badge/Followers-5-10b981?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="5 Followers" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-2&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-2&mode=dark" width="100%" alt="Abhay animated GitHub signal" />
-</picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
 <h2>The trail behind the work</h2>
 
 <div align="center">
@@ -176,10 +172,6 @@
 <p><sub>KEEP THE SIGNAL MOVING</sub></p>
 <h2>Make something worth noticing</h2>
 <p>I like working with people who care about craft, context, and shipping the useful version.</p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&website=https%3A%2F%2Fabhaysoni.dpdns.org&linkedin=abhay-soni-650b13410&variant=wow&v=wow-social-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&website=https%3A%2F%2Fabhaysoni.dpdns.org&linkedin=abhay-soni-650b13410&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="Abhay contact links" />
-</picture>
 <p>
   <a href="https://abhaysoni.dpdns.org">Portfolio</a> ·
   <a href="https://github.com/abhi-og">GitHub</a> ·
@@ -187,5 +179,5 @@
   <a href="https://codeforces.com/profile/Abhay_soni">Codeforces</a> ·
   <a href="mailto:abhispacesoni@gmail.com">Email</a>
 </p>
-<p><sub>Abhay Soni (@abhi-og)</sub></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer wave" />
 </div>
