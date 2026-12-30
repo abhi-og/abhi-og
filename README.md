@@ -3,8 +3,8 @@
 <p><sub>ABHI-OG · ABHAY SONI · LIVE PROFILE</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-1&mode=dark" width="100%" alt="Abhay Soni animated Living Identity portrait and ASCII name" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/hero?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=living-identity&label=Abhay&v=wow-living-identity-2&mode=dark" width="100%" alt="Abhay Soni animated Living Identity portrait and ASCII name" />
 </picture>
 
 <p><strong>Full-Stack, AI &amp; Systems Builder</strong> · B.Tech CSE (AI) @ Newton School of Technology</p>
@@ -33,9 +33,9 @@
 <td width="38%" valign="top">
   <p><code>LIVE SIGNAL</code></p>
   <p>
-    <strong>11</strong> original repos (12 total)<br />
+    <strong>12</strong> repositories (11 original · 1 fork)<br />
     <strong>9</strong> stars<br />
-    <strong>287</strong> contributions<br />
+    <strong>314</strong> total contributions (288 public)<br />
     <strong>5</strong> followers
   </p>
 </td>
@@ -138,21 +138,37 @@
 
 <h2>Momentum, made visible</h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Total_Contributions-314-38bdf8?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="314 Total Contributions" />
+  <img src="https://img.shields.io/badge/Repositories-12-6366f1?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="12 Repositories" />
+  <img src="https://img.shields.io/badge/Stars-9-f59e0b?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="9 Stars" />
+  <img src="https://img.shields.io/badge/Followers-5-10b981?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="5 Followers" />
+</p>
+
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Abhay animated GitHub signal" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-stats-2&mode=dark" width="100%" alt="Abhay animated GitHub signal" />
 </picture>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 <h2>The trail behind the work</h2>
 
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=abhi-og&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F274541581%3Fu%3Dbb9bd7c99d3c06284ba7ee76dfedbf591a01bc1e%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Abhay contribution energy field" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=abhi-og&bg_color=ffffff&color=1e293b&line=2563eb&point=0f172a&area=true&area_color=93c5fd&hide_border=true&custom_title=Contribution%20Activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhi-og&bg_color=0d1117&color=93c5fd&line=38bdf8&point=f8fafc&area=true&area_color=1e3a8a&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Abhay Soni GitHub Contribution Activity Graph" />
 </picture>
 
-<p align="center"><sub>287 contributions across full-stack web apps, Chrome MV3 extensions, computer vision, and AI tools</sub></p>
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=abhi-og&theme=default&hide_border=true&background=ffffff&ring=2563eb&fire=2563eb&currStreakLabel=1e293b" />
+  <img src="https://streak-stats.demolab.com/?user=abhi-og&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=93c5fd" alt="Abhay Soni GitHub Streak Stats" />
+</picture>
+</div>
+
+<p align="center"><sub>314 total contributions across public &amp; private work (288 public) — building web apps, Chrome MV3 extensions, computer vision, and AI tools</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
