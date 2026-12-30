@@ -187,5 +187,5 @@
   <a href="https://codeforces.com/profile/Abhay_soni">Codeforces</a> ·
   <a href="mailto:abhispacesoni@gmail.com">Email</a>
 </p>
-<p><sub>Abhay Soni (@abhi-og) · Built with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p><sub>Abhay Soni (@abhi-og)</sub></p>
 </div>
